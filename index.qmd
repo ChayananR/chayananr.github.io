@@ -1,0 +1,80 @@
+---
+title: "Chayanan Ruangkitwanitchakul - MBA Portfolio"
+subtitle: "University Canada West | Business & Data Analytics"
+format:
+  html:
+    theme: cosmo
+    toc: false
+    page-layout: full
+---
+
+<div id="splash-content">
+<div id="headshot-div"><img src="./Chayanan.png" /></div>
+<div>
+<h2>About Me</h2>
+
+Hello! I’m **Chayanan Ruangkitwanitchakul**, an MBA candidate at *University Canada West* with a passion for data analysis in a healthcare industry, sustainable business strategy, and digital transformation.  
+
+Currently, I’m focused on building expertise in **business analytics, operations management, and leadership development** — preparing to contribute meaningfully to organizations seeking innovative, adaptive, and ethical business practices.
+</div>
+</div>
+
+---
+
+# Education
+
+**Master of Business Administration (MBA)**  
+*University Canada West, Vancouver, BC*  
+*Expected Graduation:* May 2026  
+**Specialization:** Business Analytics  
+
+**Bachelor of Science (Biology)**  
+*Srinakharinwirot University, Bangkok, Thailand*  
+*Graduated:* May 2019  
+**Major:** Biology  
+
+---
+
+# Professional Experience
+
+**Pathology Laboratory at Hospital**  
+*Bangkok, Thailand |Surgical Pathology Laboratory*  
+    •	Gross section\
+    •	Tissue section\
+    •	Haematoxylin and Eosin staining
+
+
+**Science Teacher** 
+*Bangkok, Thailand*  
+- Created Science lab in the classroom for students\
+- Organized and supervised school science fair
+
+---
+
+# Strength 
+ - **Problem-Solving**
+ - **Adaptability**
+ - **Time Management**
+ - **Self-Motivated**
+ - **Multitasking**
+
+# Key Skills and Tools
+
+ - **Data Analysis & Visualization:** Excel, Tableau, Python (pandas, matplotlib, regression), SQL, Quarto
+ - **Business Strategy:** Market analysis, strategic planning, project management
+ - **Leadership & Collaboration:** Adaptable communicator, culturally aware of team members
+ - **Languages:** English (Fluent), Thai (Native), Korean (Basic)
+
+---
+
+# Contact
+
+📧 **Email:** chayanan.ruangki0553@myucw.ca \
+🔗 **LinkedIn:** [linkedin.com/in/ChayananRuangkitwanitchakul](https://www.linkedin.com/in/chayanan-ruangkitwanitchakul-649588240/)  \
+📍 **Location:** Vancouver, BC, Canada  
+
+---
+
+<footer style="text-align:center; font-size:0.8em; margin-top:30px;">
+© 2025 Chayanan
+</footer>

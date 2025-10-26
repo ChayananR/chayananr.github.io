@@ -1,0 +1,47 @@
+/* css styles */
+
+body {
+    background-color: #f2f2f2;
+}
+
+#about-me, header, #headshot {
+    text-align: center;
+}
+
+#quarto-header > nav {
+    background-color:rgba(0,0,0,0.8)
+}
+
+#quarto-header * {
+    color:white;
+}
+
+#splash-content {
+    display:grid;
+    grid-template-columns: 35% 65%;
+}
+
+#splash-content img {
+    border-radius: 100%;
+    padding: 40px;
+}
+
+#headshot-div {
+    display: flex;
+    align-items: center;
+}
+
+#headshot-div img {
+    max-width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+
+}
+
+main {
+    padding-top: 25px;
+}
+
+#quarto-search {
+    display:none;
+}
